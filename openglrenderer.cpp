@@ -14,7 +14,8 @@ const char *fragmentShaderSource = "#version 130\n"
                                    "}\n";
 
 OpenGLRenderer::OpenGLRenderer(QWidget *parent)
-    : QWindow((QWindow*)nullptr)
+    : QWindow((QWindow*)nullptr),
+    context(NULL)
 {
     QSurfaceFormat format;
     setSurfaceType(QWindow::OpenGLSurface);
